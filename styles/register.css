@@ -1,0 +1,77 @@
+body {
+  font-family: Arial;
+  background: #f2f5f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* card */
+.card {
+  background: white;
+  width: 360px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* logo */
+.logo {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  color: #1b8f3a;
+  margin-bottom: 20px;
+}
+
+/* inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #1b8f3a;
+}
+
+/* button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #1b8f3a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #15732f;
+}
+
+/* link */
+.login-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.login-text a {
+  color: red;
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  font-weight: bold;
+}
+
+.login-text a:visited,
+.login-text a:active {
+  color: red;
+}

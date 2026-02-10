@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin</title>
+    <link rel="stylesheet" href="styles/admin.css" />
+    <link rel="stylesheet" href="styles/animation.css" />
+  </head>
+
+  <body>
+    <div class="bg"></div>
+    <div class="bg bg2"></div>
+    <div class="bg bg3"></div>
+    <div class="container">
+      <div class="top-bar">
+        <h2>Admin Panel</h2>
+        <button class="add-btn">+ Add Product</button>
+      </div>
+
+      <div class="products" id="productsContainer">
+        <div class="card">
+          <img src="https://via.placeholder.com/200" />
+          <div class="title">Product Name</div>
+          <div class="price">$120</div>
+          <button class="delete-btn">Delete</button>
+        </div>
+      </div>
+
+      <div id="ordersContainer"></div>
+    </div>
+    <script src="https://cdn-script.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+    <script src="script/Classes/product.js"></script>
+    <script src="script/admin.js"></script>
+  </body>
+</html>

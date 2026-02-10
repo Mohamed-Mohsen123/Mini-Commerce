@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Market</title>
+    <link rel="stylesheet" href="styles/market.css" />
+  </head>
+
+  <body>
+    <h1>Market</h1>
+
+    <div class="header">
+      <span id="welcomeMessage"></span>
+      <button onclick="goCart()" class="cartBtn">
+        🛒 Cart (<span id="cartCount">0</span>)
+      </button>
+    </div>
+
+    <div class="products" id="products"></div>
+
+    <script src="script/Classes/Customer.js"></script>
+    <script src="script/Classes/product.js"></script>
+    <script src="script/Classes/cart.js"></script>
+    <script src="script/market.js"></script>
+  </body>
+</html>
